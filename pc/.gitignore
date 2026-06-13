@@ -1,0 +1,13 @@
+anchor_cache.json
+logs/
+analysis/
+test_logs/
+test_gt.csv
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+build/
+dist/
+*.egg-info/

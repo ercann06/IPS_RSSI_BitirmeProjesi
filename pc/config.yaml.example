@@ -1,0 +1,28 @@
+# v2 config.yaml.example — anchor pozisyonları kaldırıldı
+serial:
+  port: "/dev/ttyUSB0"
+  baud: 921600
+
+room:
+  width_m: 5.85
+  height_m: 3.95
+
+path_loss:
+  # Per-anchor (id sırasında: A1, A2, A3, A4)
+  # Path loss kalibrasyonu (P3) ile güncellenir
+  - {A: -42.0, n: 2.8}    # A1
+  - {A: -42.0, n: 2.8}    # A2
+  - {A: -42.0, n: 2.8}    # A3
+  - {A: -42.0, n: 2.8}    # A4
+
+ekf:
+  init_pos: [2.5, 2.0]
+  Q_pos: 0.01
+  Q_vel: 0.10
+  Q_yaw: 0.01
+  Q_bias: 1.0e-6
+  R_rssi: 9.0
+
+logging:
+  output_dir: "./logs"
+  flush_interval_s: 5.0

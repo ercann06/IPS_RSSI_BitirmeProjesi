@@ -1,0 +1,24 @@
+Command: ninja all
+[1/15] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\ercan\Desktop\ips_now_project\firmware\build\bootloader\esp-idf\esptool_py && C:\Users\ercan\.espressif\python_env\idf5.5_py3.13_env\Scripts\python.exe C:/esp/v5.5.2/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/Users/ercan/Desktop/ips_now_project/firmware/build/bootloader/bootloader.bin"
+Bootloader binary size 0x66c0 bytes. 0x940 bytes (8%) free.
+[2/15] No install step for 'bootloader'
+[3/15] Completed 'bootloader'
+[4/15] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app_main.c.obj
+[5/15] Building C object esp-idf/bmi160_driver/CMakeFiles/__idf_bmi160_driver.dir/src/bmi160_driver.c.obj
+[6/15] Building C object esp-idf/ips_provision/CMakeFiles/__idf_ips_provision.dir/src/ips_provision.c.obj
+[7/15] Building C object esp-idf/ips_app/CMakeFiles/__idf_ips_app.dir/src/ips_app_tag.c.obj
+[8/15] Linking C static library esp-idf\bmi160_driver\libbmi160_driver.a
+[9/15] Linking C static library esp-idf\ips_provision\libips_provision.a
+[10/15] Linking C static library esp-idf\ips_app\libips_app.a
+[11/15] Linking C static library esp-idf\main\libmain.a
+[12/15] Generating esp-idf/esp_system/ld/sections.ld
+[13/15] Linking CXX executable rssi_ips.elf
+[14/15] Generating binary image from built executable
+esptool.py v4.12.dev1
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated C:/Users/ercan/Desktop/ips_now_project/firmware/build/rssi_ips.bin
+[15/15] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\ercan\Desktop\ips_now_project\firmware\build\esp-idf\esptool_py && C:\Users\ercan\.espressif\python_env\idf5.5_py3.13_env\Scripts\python.exe C:/esp/v5.5.2/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Users/ercan/Desktop/ips_now_project/firmware/build/partition_table/partition-table.bin C:/Users/ercan/Desktop/ips_now_project/firmware/build/rssi_ips.bin"
+rssi_ips.bin binary size 0xc6c00 bytes. Smallest app partition is 0x300000 bytes. 0x239400 bytes (74%) free.

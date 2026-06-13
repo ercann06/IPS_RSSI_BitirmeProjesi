@@ -1,0 +1,25 @@
+serial: {port: COM6, baud: 921600}
+room: {width_m: 5.0, height_m: 5.0}
+path_loss:
+  - {A: -60.0, n: 2.85}   # A1
+  - {A: -63.5, n: 2.72}   # A2
+  - {A: -59.0, n: 2.91}   # A3
+  - {A: -61.0, n: 2.80}   # A4
+ekf:
+  init_pos: [3.0, 2.0]
+  Q_pos: 0.01
+  Q_vel: 0.1
+  Q_yaw: 0.01
+  Q_bias: 1.0e-06
+  R_rssi: 64.0   
+  accel_bias: [0.27, -1.08, 0.32]
+  zupt_enabled: true
+  zupt_accel_threshold: 1.0   
+  zupt_gyro_threshold: 0.05
+  zupt_window_samples: 30     
+  R_zupt: 0.001
+  rssi_filter_enabled: true
+  rssi_filter_window: 5
+  rssi_filter_outlier_sigma: 3.0
+logging: {output_dir: ./logs, format: parquet, flush_interval_s: 5.0}
+bridge_mode: true

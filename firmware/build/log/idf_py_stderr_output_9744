@@ -1,0 +1,13 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Users\ercan\.espressif\python_env\idf5.5_py3.13_env\Scripts\python.exe -DESP_PLATFORM=1 -DIDF_TARGET=esp32 -DCCACHE_ENABLE=1 C:\Users\ercan\Desktop\ips_now_project\firmware
+fatal: bad config line 2 in file C:/esp/v5.5.2/esp-idf/.git/modules/components/bootloader/subproject/components/micro-ecc/micro-ecc/config
+CMake Error at C:/esp/v5.5.2/esp-idf/tools/cmake/build.cmake:328 (message):
+  Failed to resolve component 'esp_now' required by component 'ips_radio':
+  unknown name.
+Call Stack (most recent call first):
+  C:/esp/v5.5.2/esp-idf/tools/cmake/build.cmake:371 (__build_resolve_and_add_req)
+  C:/esp/v5.5.2/esp-idf/tools/cmake/build.cmake:372 (__build_expand_requirements)
+  C:/esp/v5.5.2/esp-idf/tools/cmake/build.cmake:685 (__build_expand_requirements)
+  C:/esp/v5.5.2/esp-idf/tools/cmake/project.cmake:740 (idf_build_process)
+  CMakeLists.txt:7 (project)
+
+

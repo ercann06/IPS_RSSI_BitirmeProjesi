@@ -1,0 +1,18 @@
+Command: ninja all
+[1/11] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\ercan\Desktop\ips_now_project\firmware\build\bootloader\esp-idf\esptool_py && C:\Users\ercan\.espressif\python_env\idf5.5_py3.13_env\Scripts\python.exe C:/esp/v5.5.2/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/Users/ercan/Desktop/ips_now_project/firmware/build/bootloader/bootloader.bin"
+Bootloader binary size 0x66c0 bytes. 0x940 bytes (8%) free.
+[2/11] No install step for 'bootloader'
+[3/11] Completed 'bootloader'
+[4/11] Building C object esp-idf/ips_radio/CMakeFiles/__idf_ips_radio.dir/src/ips_radio.c.obj
+[5/11] Linking C static library esp-idf\ips_radio\libips_radio.a
+[6/11] Linking C static library esp-idf\main\libmain.a
+[7/11] Generating esp-idf/esp_system/ld/sections.ld
+[8/11] Building C object CMakeFiles/rssi_ips.elf.dir/project_elf_src_esp32.c.obj
+[9/11] Linking CXX executable rssi_ips.elf
+FAILED: rssi_ips.elf 
+C:\WINDOWS\system32\cmd.exe /C "cd . && C:\Users\ercan\.espressif\tools\xtensa-esp-elf\esp-14.2.0_20251107\xtensa-esp-elf\bin\xtensa-esp32-elf-g++.exe -mlongcalls -Wno-frame-address  -fno-builtin-memcpy -fno-builtin-memset -fno-builtin-bzero -fno-builtin-stpcpy -fno-builtin-strncpy -nostartfiles    -Wl,--cref -Wl,--defsym=IDF_TARGET_ESP32=0 -Wl,--Map=C:/Users/ercan/Desktop/ips_now_project/firmware/build/rssi_ips.map -Wl,--no-warn-rwx-segments -Wl,--orphan-handling=warn -fno-rtti -fno-lto -Wl,--gc-sections -Wl,--warn-common -T esp32.peripherals.ld -T esp32.rom.ld -T esp32.rom.api.ld -T esp32.rom.libgcc.ld -T esp32.rom.newlib-data.ld -T esp32.rom.syscalls.ld -T esp32.rom.libc-funcs.ld -T esp32.rom.newlib-reent-funcs.ld -T memory.ld -T sections.ld @CMakeFiles\rssi_ips.elf.rsp -o rssi_ips.elf && cd ."
+C:/Users/ercan/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/bin/../lib/gcc/xtensa-esp-elf/14.2.0/../../../../xtensa-esp-elf/bin/ld.exe: C:/esp/v5.5.2/esp-idf/components/esp_wifi/lib/esp32/libpp.a(hal_mac.o): in function `hal_init':
+(.text.hal_init+0x40): multiple definition of `hal_init'; esp-idf/ips_hal/libips_hal.a(hal.c.obj):C:/Users/ercan/Desktop/ips_now_project/firmware/components/ips_hal/src/hal.c:69: first defined here
+collect2.exe: error: ld returned 1 exit status
+ninja: build stopped: subcommand failed.

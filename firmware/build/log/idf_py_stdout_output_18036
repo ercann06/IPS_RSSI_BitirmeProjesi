@@ -1,0 +1,199 @@
+Command: C:\Users\ercan\.espressif\python_env\idf5.5_py3.13_env\Scripts\python.exe C:\esp\v5.5.2\esp-idf\tools/idf_monitor.py -p COM6 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\ercan\Desktop\ips_now_project\firmware\build\rssi_ips.elf C:\Users\ercan\Desktop\ips_now_project\firmware\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ercan\.espressif\python_env\idf5.5_py3.13_env\Scripts\python.exe' 'C:\esp\v5.5.2\esp-idf\tools\idf.py' '-p' 'COM6'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6384
+load:0x40078000,len:15916
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF -128-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May 19 2026 18:43:16[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (36) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ccb8h (117944) map[0m
+[0;32mI (127) esp_image: segment 1: paddr=0002cce0 vaddr=3ffb0000 size=03338h ( 13112) load[0m
+[0;32mI (132) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=8dad4h (580308) map[0m
+[0;32mI (331) esp_image: segment 3: paddr=000bdafc vaddr=3ffb3338 size=00b40h (  2880) load[0m
+[0;32mI (332) esp_image: segment 4: paddr=000be644 vaddr=40080000 size=18568h ( 99688) load[0m
+[0;32mI (373) esp_image: segment 5: paddr=000d6bb4 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (385) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (386) boot: Disabling RNG early entropy source...[0m
+[0;32mI (396) cpu_start: Multicore app[0m
+[0;32mI (404) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (404) cpu_start: Pro cpu start user code[0m
+[0;32mI (405) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (409) app_init: Application information:[0m
+[0;32mI (414) app_init: Project name:     rssi_ips[0m
+[0;32mI (419) app_init: App version:      1[0m
+[0;32mI (423) app_init: Compile time:     May 19 2026 18:42:52[0m
+[0;32mI (429) app_init: ELF file SHA256:  32807fd8f...[0m
+[0;32mI (435) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (440) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (445) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (450) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (455) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (462) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (468) heap_init: At 3FFB8310 len 00027CF0 (159 KiB): DRAM[0m
+[0;32mI (474) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (480) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (487) heap_init: At 40098568 len 00007A98 (30 KiB): IRAM[0m
+[0;32mI (494) spi_flash: detected chip: generic[0m
+[0;32mI (498) spi_flash: flash io: dio[0m
+[0;32mI (502) main_task: Started on CPU0[0m
+[0;32mI (506) main_task: Calling app_main()[0m
+[0;32mI (510) main: Boot · M4 test[0m
+[0;32mI (526) ips_nvs: NVS loaded · role=2 anchor_id=0 master=0 ch=6 pos=(0.00, 0.00) tag_tx_mode=1 schema=v3[0m
+[0;32mI (528) provision: Provision RPC active=1 · mode=production[0m
+[0;32mI (532) main: Role: TAG  anchor_id=0  ch=6  master=0[0m
+[0;32mI (538) main: TAG: BMI160 init[0m
+[0;32mI (542) bmi160: Init başlıyor...[0m
+[0;32mI (548) bmi160: CHIPID OK (0xD1) @ 0x69[0m
+[0;32mI (706) bmi160: PMU OK (0x14)[0m
+[0;32mI (707) bmi160: Init tamam · 100Hz, accel ±4g, gyro ±500°/s[0m
+[0;32mI (707) bmi160: Sanity Z: 17630 (expected ~8192) FAIL[0m
+[0;33mW (711) main: BMI160 sanity fail — tag yatay değil veya konfig hatalı[0m
+[0;32mI (718) bmi160: Gyro calib · 10000 ms · cihazı SABİT tut[0m
+[0;32mI (10725) bmi160: Calib OK · bias = gx=26 gy=5 gz=-10 (samples=1000)[0m
+[0;32mI (10727) ips_nvs: NVS saved · role=2 pos=(0.00, 0.00)[0m
+[0;32mI (10727) main: Bias değerleri NVS'e kaydedildi.[0m
+[0;32mI (10736) wifi:wifi driver task: 3ffc2348, prio:23, stack:6656, core=0[0m
+[0;32mI (10743) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (10743) wifi:wifi certification version: v7.0[0m
+[0;32mI (10747) wifi:config NVS flash: enabled[0m
+[0;32mI (10750) wifi:config nano formatting: disabled[0m
+[0;32mI (10755) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (10760) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (10764) wifi:Init management short buffer num: 32[0m
+[0;32mI (10768) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (10773) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (10777) wifi:Init static rx buffer num: 16[0m
+[0;32mI (10781) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (10786) wifi_init: accept mbox: 6[0m
+[0;32mI (10789) wifi_init: tcpip mbox: 32[0m
+[0;32mI (10793) wifi_init: udp mbox: 6[0m
+[0;32mI (10797) wifi_init: tcp mbox: 6[0m
+[0;32mI (10801) wifi_init: tcp tx win: 5760[0m
+[0;32mI (10805) wifi_init: tcp rx win: 5760[0m
+[0;32mI (10810) wifi_init: tcp mss: 1440[0m
+[0;32mI (10814) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (10818) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (10824) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (10905) wifi:mode : sta (20:9b:a9:61:dd:94)[0m
+[0;32mI (10906) wifi:enable tsf[0m
+[0;32mI (10911) ESPNOW: espnow [version: 2.0] init[0m
+[0;32mI (10911) ips_radio: Radio init OK — channel=6[0m
+[0;32mI (10911) main: Tag app başlatılıyor...[0m
+[0;32mI (10915) tag_app: Tag TX mode: BROADCAST[0m
+[0;32mI (10920) health: Anchors alive: 0/4 -> LED mode 4[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6384
+load:0x40078000,len:15916
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF -128-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May 19 2026 18:43:16[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (36) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ccb8h (117944) map[0m
+[0;32mI (127) esp_image: segment 1: paddr=0002cce0 vaddr=3ffb0000 size=03338h ( 13112) load[0m
+[0;32mI (132) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=8dad4h (580308) map[0m
+[0;32mI (331) esp_image: segment 3: paddr=000bdafc vaddr=3ffb3338 size=00b40h (  2880) load[0m
+[0;32mI (332) esp_image: segment 4: paddr=000be644 vaddr=40080000 size=18568h ( 99688) load[0m
+[0;32mI (373) esp_image: segment 5: paddr=000d6bb4 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (385) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (386) boot: Disabling RNG early entropy source...[0m
+[0;32mI (396) cpu_start: Multicore app[0m
+[0;32mI (404) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (404) cpu_start: Pro cpu start user code[0m
+[0;32mI (405) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (409) app_init: Application information:[0m
+[0;32mI (414) app_init: Project name:     rssi_ips[0m
+[0;32mI (419) app_init: App version:      1[0m
+[0;32mI (423) app_init: Compile time:     May 19 2026 18:42:52[0m
+[0;32mI (429) app_init: ELF file SHA256:  32807fd8f...[0m
+[0;32mI (435) app_init: ESP-IDF:          -128-NOTFOUND[0m
+[0;32mI (440) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (445) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (450) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (455) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (462) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (468) heap_init: At 3FFB8310 len 00027CF0 (159 KiB): DRAM[0m
+[0;32mI (474) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (480) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (487) heap_init: At 40098568 len 00007A98 (30 KiB): IRAM[0m
+[0;32mI (494) spi_flash: detected chip: generic[0m
+[0;32mI (498) spi_flash: flash io: dio[0m
+[0;32mI (502) main_task: Started on CPU0[0m
+[0;32mI (506) main_task: Calling app_main()[0m
+[0;32mI (510) main: Boot · M4 test[0m
+[0;32mI (526) ips_nvs: NVS loaded · role=2 anchor_id=0 master=0 ch=6 pos=(0.00, 0.00) tag_tx_mode=1 schema=v3[0m
+[0;32mI (528) provision: Provision RPC active=1 · mode=production[0m
+[0;32mI (532) main: Role: TAG  anchor_id=0  ch=6  master=0[0m
+[0;32mI (538) main: TAG: BMI160 init[0m
+[0;32mI (542) bmi160: Init başlıyor...[0m
+[0;32mI (548) bmi160: CHIPID OK (0xD1) @ 0x69[0m
+[0;32mI (706) bmi160: PMU OK (0x14)[0m
+[0;32mI (707) bmi160: Init tamam · 100Hz, accel ±4g, gyro ±500°/s[0m
+[0;32mI (707) bmi160: Sanity Z: 17566 (expected ~8192) FAIL[0m
+[0;33mW (711) main: BMI160 sanity fail — tag yatay değil veya konfig hatalı[0m
+[0;32mI (718) bmi160: Gyro calib · 10000 ms · cihazı SABİT tut[0m
+[0;32mI (10725) bmi160: Calib OK · bias = gx=26 gy=5 gz=-10 (samples=1000)[0m
+[0;32mI (10727) ips_nvs: NVS saved · role=2 pos=(0.00, 0.00)[0m
+[0;32mI (10727) main: Bias değerleri NVS'e kaydedildi.[0m
+[0;32mI (10736) wifi:wifi driver task: 3ffc2348, prio:23, stack:6656, core=0[0m
+[0;32mI (10743) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (10743) wifi:wifi certification version: v7.0[0m
+[0;32mI (10747) wifi:config NVS flash: enabled[0m
+[0;32mI (10750) wifi:config nano formatting: disabled[0m
+[0;32mI (10755) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (10760) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (10764) wifi:Init management short buffer num: 32[0m
+[0;32mI (10768) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (10773) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (10777) wifi:Init static rx buffer num: 16[0m
+[0;32mI (10781) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (10786) wifi_init: accept mbox: 6[0m
+[0;32mI (10789) wifi_init: tcpip mbox: 32[0m
+[0;32mI (10793) wifi_init: udp mbox: 6[0m
+[0;32mI (10797) wifi_init: tcp mbox: 6[0m
+[0;32mI (10801) wifi_init: tcp tx win: 5760[0m
+[0;32mI (10805) wifi_init: tcp rx win: 5760[0m
+[0;32mI (10810) wifi_init: tcp mss: 1440[0m
+[0;32mI (10814) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (10818) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (10824) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (10905) wifi:mode : sta (20:9b:a9:61:dd:94)[0m
+[0;32mI (10906) wifi:enable tsf[0m
+[0;32mI (10911) ESPNOW: espnow [version: 2.0] init[0m
+[0;32mI (10911) ips_radio: Radio init OK — channel=6[0m
+[0;32mI (10912) main: Tag app başlatılıyor...[0m
+[0;32mI (10915) tag_app: Tag TX mode: BROADCAST[0m
+[0;32mI (10920) health: Anchors alive: 0/4 -> LED mode 4[0m
